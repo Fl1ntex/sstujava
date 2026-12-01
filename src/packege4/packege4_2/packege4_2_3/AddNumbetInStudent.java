@@ -5,20 +5,28 @@ import packege4.packege4_1.packege4_1_1.NotHaveRule;
 import packege4.packege4_1.packege4_1_1.Rule;
 import packege4.packege4_1.packege4_1_1.Student;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Random;
 
 public class AddNumbetInStudent {
-    public static void addNumber(Student[] array){
-        try {
-            Random r= new Random();
-            for (Student s:array){
-                s.add(r.nextInt(10));
+    public static boolean addNumber(Student[] array){
+        Random r = new Random();
+        List<Object> arr = new ArrayList<>(array.length);
+        for (int i = 0; i < array.length; i++){
+            int val = r.nextInt(1,11);
+            if (array[i].isAddEstimation(val)){
+                arr.add(val);
             }
-        } catch (IncorrectAssessment e){
-            System.out.println("ne dobavili");
-        } catch (NotHaveRule e){
-            System.out.println(e.getMessage());
+            else {
+                System.out.println("ne dobavili");
+                return false;
+            }
         }
+        for (int i = 0; i < array.length; i++){
+            array[i].add(arr.get(i));
+        }
+        return true;
     }
 }
 

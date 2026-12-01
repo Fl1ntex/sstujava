@@ -19,8 +19,8 @@ public class Korobka <T>{
 
 
     public void setField(T object){
-        if (object == null){
-            throw new IllegalArgumentException("korobka pysta");
+        if (this.object != null){
+            throw new IllegalArgumentException("korobka ne pysta");
         }
         this.object = object;
     }

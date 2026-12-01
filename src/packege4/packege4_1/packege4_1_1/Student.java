@@ -1,5 +1,6 @@
 package packege4.packege4_1.packege4_1_1;
 
+import java.rmi.server.RemoteObjectInvocationHandler;
 import java.util.ArrayList;
 
 public class Student <T> {
@@ -47,6 +48,9 @@ public class Student <T> {
         this.rule = rule;
     }
 
+    public boolean isAddEstimation(Object val){
+        return rule.rule(val);
+    }
 
     @Override
     public String toString(){
