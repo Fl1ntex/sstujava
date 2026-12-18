@@ -1,6 +1,6 @@
 package packege2.packege2_1.packege2_1_5;
 
-public sealed class Point permits Point3D{
+public sealed class Point implements Cloneable permits Point3D {
     private int x;
     private int y;
 
@@ -36,5 +36,13 @@ public sealed class Point permits Point3D{
         if (val == null) {
             throw new NullPointerException();
         }
+    }
+
+    public double getDistance(Point p) {
+        return Math.sqrt(Math.pow(x - p.x, 2) + Math.pow(y - p.y, 2));
+    }
+
+    public Point clone(){
+        return new Point(this);
     }
 }

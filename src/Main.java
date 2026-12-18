@@ -1,15 +1,12 @@
+import packege6.packege6_3.packege6_3_2.Filter;
 
-import packege4.packege4_2.packege4_2_3.AddNumbetInStudent;
-import packege5.packege5_2.packege5_2_2.Point;
-import packege6.packege6_1.packege6_1_1.Korobka;
-import packege6.packege6_1.packege6_1_2.Storage;
-import packege4.packege4_1.packege4_1_1.Rule;
-import packege4.packege4_1.packege4_1_1.Student;
-import packege6.packege6_1.packege6_1_6.Stack;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
 
 public class Main {
     public static void main(String[] args) {
-
 
     }
 }

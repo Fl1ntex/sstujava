@@ -64,12 +64,13 @@ public class Line implements GetFullLenght {
         if (o == null) return false;
         if (o.getClass() != getClass()) return false;
         Line l = (Line) o;
-        if (start.equals(((Line) o).getStart()) && end.equals(((Line) o).getEnd())){
-            return true;
+
+        if (start.equals(l.getStart()) && end.equals(l.getEnd())){
+            if (end.equals(l.getStart()) && start.equals(l.getEnd())){
+                return true;
+            }
         }
-        if (end.equals(((Line) o).getStart()) && start.equals(((Line) o).getEnd())){
-            return true;
-        }
+
         return false;
     }
 
