@@ -1,4 +1,4 @@
-package packege7.packege7_1.paclege7_1_7;
+package packege7.packege7_1.packege7_1_7;
 
 import packege5.packege5_2.packege5_2_2.Point;
 import packege5.packege5_2.packege5_2_2.Point3D;
