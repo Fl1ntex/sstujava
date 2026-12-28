@@ -11,6 +11,7 @@ public class Cat extends Animal implements Meowable{
     public void meow(){
         System.out.println(name + " muy");
     }
+
     @Override
     public void golos(int n){
         while (n-- > 0){

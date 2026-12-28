@@ -1,7 +1,7 @@
 package packege2.packege2_3.packege2_3_1;
 
 public interface Sum {
-    double sum(Number... array);
+    double sum(Object... array);
 }
 
 //Fractions f = new Fractions(3,5);

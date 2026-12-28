@@ -1,14 +1,20 @@
 package packege2.packege2_3.packege2_3_5;
 
 public class FullLenght {
-    public static double getFullLenght(GetFullLenght... array) {
+    public static double getFullLenght(Object... array) {
         double res = 0;
 
-        for (GetFullLenght i:array) {
-            if (i == null) {
+        for (Object i:array) {
+            if (i == null){
                 throw new NullPointerException();
             }
-            res += i.getLenght();
+
+            if (i instanceof String){
+                res += ((String) i).length();
+            }
+            else if (i instanceof GetFullLenght){
+                res += ((GetFullLenght) i).getLenght();
+            }
         }
         return res;
     }
