@@ -16,6 +16,11 @@ public final class Point3D extends Point implements Cloneable {
         this.z = z;
     }
 
+
+    public void sdvigZ(int n) {
+        z += n;
+    }
+
     @Override
     public String toString() {
         return "Point3D{"
@@ -47,4 +52,5 @@ public final class Point3D extends Point implements Cloneable {
     public Point3D clone(){
         return new Point3D(this.getX(),this.getY(),z);
     }
+
 }

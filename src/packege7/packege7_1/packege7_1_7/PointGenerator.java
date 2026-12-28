@@ -8,7 +8,7 @@ public abstract class PointGenerator {
         return new Point(x,y);
     }
 
-    public static Point generatePoint(int x, int y, int z){
+    public static Point3D generatePoint(int x, int y, int z){
         return new Point3D(x,y,z);
     }
 }

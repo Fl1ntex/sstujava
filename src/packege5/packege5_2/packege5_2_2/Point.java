@@ -28,6 +28,14 @@ public sealed class Point permits Point3D {
         return y;
     }
 
+    public void sdvigX(int n){
+        x += n;
+    }
+
+    public void sdvigY(int n){
+        y += n;
+    }
+
     @Override
     public String toString(){
         return "{" + x + ":" + y + "}";

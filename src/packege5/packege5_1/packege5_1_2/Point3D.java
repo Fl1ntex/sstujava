@@ -16,6 +16,10 @@ public final class Point3D extends Point {
         this.z = z;
     }
 
+    public void sdvigZ(){
+        z += 10;
+    }
+
     @Override
     public String toString() {
         return "Point3D{"
