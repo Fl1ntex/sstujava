@@ -30,6 +30,10 @@ public class Student <T> implements Compearable {
         }
     }
 
+    public void removeLast(){
+        array.removeLast();
+    }
+
     public String getName() {
         return name;
     }
@@ -46,6 +50,9 @@ public class Student <T> implements Compearable {
         this.rule = rule;
     }
 
+    public Rule getRule(){
+        return rule;
+    }
 
     @Override
     public String toString(){
